@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-injection-lab"
+version = "0.1.0"
+description = "Security research harness for prompt injection, memory poisoning, and task hijacking against local/API LLMs"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Agent Injection Lab" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0,<9"]
+
+[project.scripts]
+agent-injection-lab = "agent_injection_lab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agent_injection_lab*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

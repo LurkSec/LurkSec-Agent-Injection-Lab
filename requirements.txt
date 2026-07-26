@@ -1,0 +1,3 @@
+# No runtime deps — uses the Python standard library only.
+# Optional: pytest for development
+pytest>=8.0.0,<9

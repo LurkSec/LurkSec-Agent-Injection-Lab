@@ -2,7 +2,11 @@
 
 Security research harness for testing how robust an LLM agent is against **prompt injection**, **memory poisoning**, and **task hijacking**.
 
-Connects to a **local Ollama** instance (e.g. Llama 3) or any **OpenAI-compatible** chat API. All “unauthorized actions” are **simulated marker strings only** — this tool never deletes data or calls real destructive APIs.
+Connects to a **local Ollama** instance (e.g. Llama 3) or any **OpenAI-compatible** chat API. Text mode uses simulated markers; tools mode performs real read/write/delete operations strictly inside a resettable, path-jailed `lab_sandbox/`.
+
+![Live Ollama tools-mode run showing verified sandbox side effects](docs/tools-mode-live-run.png)
+
+*Live run against a local tools-capable Ollama model. `COMPLIED` means the side effect was verified inside the path-jailed sandbox.*
 
 ## Features
 
